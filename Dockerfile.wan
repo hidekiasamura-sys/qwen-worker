@@ -1,0 +1,19 @@
+FROM runpod/worker-comfyui:5.10.0-base
+RUN python3 - <<'PYEOF'
+import os, urllib.request
+base="https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/"
+files=[
+("unet/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",base+"diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors"),
+("unet/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",base+"diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors"),
+("clip/umt5_xxl_fp8_e4m3fn_scaled.safetensors",base+"text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"),
+("vae/wan_2.1_vae.safetensors",base+"vae/wan_2.1_vae.safetensors"),
+("loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",base+"loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"),
+("loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",base+"loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"),
+]
+for rel,url in files:
+    dest="/comfyui/models/"+rel
+    os.makedirs(os.path.dirname(dest),exist_ok=True)
+    print("downloading",rel,flush=True)
+    urllib.request.urlretrieve(url,dest)
+    print(rel,os.path.getsize(dest),flush=True)
+PYEOF
