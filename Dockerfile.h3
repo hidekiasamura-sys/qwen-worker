@@ -1,0 +1,17 @@
+FROM runpod/worker-comfyui:5.10.0-base
+RUN python3 - <<'PYEOF'
+import os, urllib.request
+base="https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/"
+files=[
+("unet/minimax_h3_fl2va_pruned_int8_convrot.safetensors",base+"diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors"),
+("clip/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",base+"text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"),
+("vae/minimax_h3_video_vae_int8_convrot.safetensors",base+"vae/minimax_h3_video_vae_int8_convrot.safetensors"),
+("vae/minimax_h3_audio_vae_fp32.safetensors",base+"vae/minimax_h3_audio_vae_fp32.safetensors"),
+]
+for rel,url in files:
+    dest="/comfyui/models/"+rel
+    os.makedirs(os.path.dirname(dest),exist_ok=True)
+    print("downloading",rel,flush=True)
+    urllib.request.urlretrieve(url,dest)
+    print(rel,os.path.getsize(dest),flush=True)
+PYEOF
