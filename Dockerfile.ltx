@@ -1,0 +1,14 @@
+FROM runpod/worker-comfyui:5.10.0-base
+RUN python3 - <<'PYEOF'
+import os, urllib.request
+files=[
+("checkpoints/10Eros_v1.4_fp8mixed_learned.safetensors","https://huggingface.co/TenStrip/LTX2.3-10Eros/resolve/main/10Eros_v1.4_fp8mixed_learned.safetensors"),
+("clip/gemma-3-12b-it-ablit-norms-biproj-fp8mixed.safetensors","https://huggingface.co/TenStrip/LTX2.3-10Eros/resolve/main/text_encoders/gemma-3-12b-it-ablit-norms-biproj-fp8mixed.safetensors"),
+]
+for rel,url in files:
+    dest="/comfyui/models/"+rel
+    os.makedirs(os.path.dirname(dest),exist_ok=True)
+    print("downloading",rel,flush=True)
+    urllib.request.urlretrieve(url,dest)
+    print(rel,os.path.getsize(dest),flush=True)
+PYEOF
