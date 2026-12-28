@@ -9,6 +9,8 @@ files=[
 ("vae/wan_2.1_vae.safetensors",base+"vae/wan_2.1_vae.safetensors"),
 ("loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",base+"loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"),
 ("loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",base+"loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"),
+("loras/Wan2.2_LightX2V_high_n54vv.safetensors","https://huggingface.co/GSsmart/Wan2.2_GSsmart_Uncensored/resolve/main/Wan2.2_LightX2V_high_n54vv.safetensors"),
+("loras/Wan2.2_LightX2V_low_n54vv.safetensors","https://huggingface.co/GSsmart/Wan2.2_GSsmart_Uncensored/resolve/main/Wan2.2_LightX2V_low_n54vv.safetensors"),
 ]
 for rel,url in files:
     dest="/comfyui/models/"+rel
