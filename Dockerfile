@@ -6,6 +6,7 @@ files=[
 ("clip/qwen_2.5_vl_7b_fp8_scaled.safetensors","https://huggingface.co/Comfy-Org/Qwen-Image/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors"),
 ("vae/qwen_image_vae.safetensors","https://huggingface.co/Comfy-Org/Qwen-Image/resolve/main/split_files/vae/qwen_image_vae.safetensors"),
 ("loras/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors","https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/main/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors"),
+("loras/Qwen-Image-Edit-Unblur-Upscale_20.safetensors","https://huggingface.co/prithivMLmods/Qwen-Image-Edit-2511-Unblur-Upscale/resolve/main/Qwen-Image-Edit-Unblur-Upscale_20.safetensors"),
 ("loras/qwen-image-edit-plus-nsfw-lora.safetensors","https://huggingface.co/ScottzillaSystems/qwen-image-edit-plus-nsfw-lora/resolve/main/qwen-image-edit-plus-nsfw-lora.safetensors"),
 ]
 for rel,url in files:
