@@ -7,6 +7,7 @@ files=[
 ("vae/qwen_image_vae.safetensors","https://huggingface.co/Comfy-Org/Qwen-Image/resolve/main/split_files/vae/qwen_image_vae.safetensors"),
 ("loras/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors","https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/main/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors"),
 ("loras/Qwen-Image-Edit-Unblur-Upscale_20.safetensors","https://huggingface.co/prithivMLmods/Qwen-Image-Edit-2511-Unblur-Upscale/resolve/main/Qwen-Image-Edit-Unblur-Upscale_20.safetensors"),
+("loras/Qwen_Image_Edit_2511_All_included_v2.safetensors","https://huggingface.co/RunningHubAI/rh-qwen2511nsfw-lora/resolve/main/Qwen_Image_Edit_2511_All_included_with_extra_gay_v2.0.safetensors"),
 ("loras/SEXGOD_FemaleNudity_QwenEdit_2511_v2.safetensors","https://huggingface.co/SexGod1979/QwenEdit_2511_FemaleNudity/resolve/main/SEXGOD_FemaleNudity_QwenEdit_2511_v2.safetensors"),
 ("loras/qwen-image-edit-plus-nsfw-lora.safetensors","https://huggingface.co/ScottzillaSystems/qwen-image-edit-plus-nsfw-lora/resolve/main/qwen-image-edit-plus-nsfw-lora.safetensors"),
 ]
