@@ -11,6 +11,8 @@ files=[
 ("loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",base+"loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"),
 ("loras/Wan2.2_LightX2V_high_n54vv.safetensors","https://huggingface.co/GSsmart/Wan2.2_GSsmart_Uncensored/resolve/main/Wan2.2_LightX2V_high_n54vv.safetensors"),
 ("loras/Wan2.2_LightX2V_low_n54vv.safetensors","https://huggingface.co/GSsmart/Wan2.2_GSsmart_Uncensored/resolve/main/Wan2.2_LightX2V_low_n54vv.safetensors"),
+("loras/female_genitalia_enhancer_high.safetensors","https://huggingface.co/rzgar/Wan2.2-Bernini-R-Motion-Enhancer-n4w-i2v/resolve/main/female_genitalia_enhancer_high.safetensors"),
+("loras/female_genitalia_enhancer_low.safetensors","https://huggingface.co/rzgar/Wan2.2-Bernini-R-Motion-Enhancer-n4w-i2v/resolve/main/female_genitalia_enhancer_low.safetensors"),
 ]
 for rel,url in files:
     dest="/comfyui/models/"+rel
